@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuidado de Gatos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="header-top">
+        <img src="cat1.png" alt="Logo Cuidado de Gatitos" class="logo-mini">
+        <h1>Cuidado de Gatitos</h1>
+        <img src="caat1.png" alt="Gatito decorativo" class="img-titulo">
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="#heroe">Inicio</a></li>
+            <li><a href="#servicios">Consejos</a></li>
+            <li><a href="#contacto">Enviar consulta y/o duda</a></li>
+            <li><a href="chat.html">💬 Chat</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section id="heroe">
+        <h2>Amor y cuidado para tu felino</h2>
+        <p>Usamos consejos de expertos para crear gatos felices y saludables.</p>
+    </section>
+
+    <section id="servicios">
+        <h3>Nuestros Consejos</h3>
+        <div class="consejos-container">
+            <article>
+                <h4>🍗 Alimentación saludable</h4>
+                <p>Comida balanceada y agua fresca siempre disponible para tu gato.</p>
+                <a href="https://es.cats.com/guia-de-alimentacion-para-gatos">Más información sobre alimentación felina</a>
+            </article>
+            <article>
+                <h4>🧼 Higiene y arena</h4>
+                <p>Limpieza diaria de la bandeja y cambio de arena semanal.</p>
+                <a href="https://es.cats.com/cuidado-de-gatos-para-principiantes">Ver consejos de limpieza</a>
+            </article>
+            <article>
+                <h4>🏥 Visitas al veterinario</h4>
+                <p>Vacunas y chequeos anuales para mantener a tu gato sano.</p>
+                <a href="https://clinicaveterinariaestivet.com/2023/11/23/como-preparar-mascota-vistia-veterinario/">Tips para preparar a tu mascota para ir al veterinario</a>
+            </article>
+        </div>
+    </section>
+
+    <!-- FORMULARIO DE CONSULTA SOBRE TU GATO (registrar-idea) -->
+    <section id="contacto">
+        <h2>¿Tienes dudas sobre el cuidado de tu gatito? ¡Cuéntanos y te enviamos una guía personalizada gratis! 🐾</h2>
+
+        <form action="/registrar-idea" method="POST">
+            <div>
+                <label for="nombre">Tu nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej: Sheriet Ramos" required>
+            </div>
+            <div>
+                <label for="nombreGato">Nombre de tu gato:</label>
+                <input type="text" id="nombreGato" name="nombreGato" placeholder="Ej: Venus, Luna, Lucas..." required>
+            </div>
+            <div>
+                <label for="tipoAlimentacion">Tipo de alimentación:</label>
+                <select id="tipoAlimentacion" name="tipoAlimentacion" required>
+                    <option value="">Seleccione...</option>
+                    <option value="Seca">Seca (croquetas)</option>
+                    <option value="Húmeda">Húmeda (latas/sobres)</option>
+                    <option value="Mixta">Mixta (seca + húmeda)</option>
+                    <option value="Medicada">Medicada (prescripción veterinaria)</option>
+                    <option value="Casera">Alimentación preparada en casa</option>
+                </select>
+            </div>
+            <div>
+                <label for="consulta">¿Cuál es tu consulta?</label>
+                <textarea id="consulta" name="consulta" spellcheck="false" placeholder="Ej: ¿Cuántas veces al día debo alimentar a mi gato adulto?" required></textarea>
+            </div>
+            <button class="button-8" type="submit" role="button">Enviar consulta 🐱</button>
+        </form>
+    </section>
+
+    <!-- LOGIN -->
+    <section id="login">
+        <h2>Iniciar Sesión</h2>
+        <form action="/login" method="POST">
+            <div>
+                <label for="usuario">Usuario:</label>
+                <input type="text" id="usuario" name="usuario" placeholder="Introduzca su usuario" required>
+            </div>
+            <div>
+                <label for="clave">Clave:</label>
+                <input type="password" id="clave" name="clave" placeholder="Introduzca su clave" required>
+            </div>
+            <button class="button-8" type="submit" role="button">Iniciar Sesión</button>
+        </form>
+    </section>
+
+    <aside>
+        <h5>📱 ¡Nuestras redes sociales!</h5>
+        <div><a href="https://www.instagram.com/">Instagram 📸</a></div>
+        <div><a href="https://www.facebook.com/">Facebook 🐱</a></div>
+        <div><a href="https://www.tiktok.com/">TikTok 🐾</a></div>
+
+        <h4>Noticias Recientes</h4>
+        <p>🎉 ¡Lanzamos nuestra guía de cuidados esenciales para gatos! 🎉</p>
+    </aside>
+</main>
+
+<footer>
+    <p>Contacto: cuidadores@michis.cl | Tel: +56 9 1234 5678</p>
+    <p>&copy; 2026 - Cuidado de Gatos - IP Santo Tomás</p>
+</footer>
+
+</body>
+</html>

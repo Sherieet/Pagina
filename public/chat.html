@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat en Tiempo Real</title>
+  <link rel="stylesheet" href="chat.css" />
+</head>
+<body>
+
+
+  <!-- PANTALLA 1: Login (se ve al entrar) -->
+
+  <div id="pantalla-login">
+    <div class="login-box">
+      <h1>💬 Chat en Tiempo Real</h1>
+      <p>Ingresa tu nombre de usuario para comenzar</p>
+      <input type="text" id="input-usuario" placeholder="Tu nombre..." maxlength="20" />
+      <button id="btn-entrar">Entrar al Chat</button>
+    </div>
+  </div>
+
+ 
+  <!-- PANTALLA 2: Chat (oculta hasta hacer login)  -->
+ 
+  <div id="pantalla-chat" class="oculto">
+
+    <!-- Barra superior -->
+    <header class="chat-header">
+      <h2>💬 Chat</h2>
+      <span id="sala-actual-label">Sala: General</span>
+      <span id="usuario-label"></span>
+<a href="/" style="background:linear-gradient(135deg,#f0c8f0,#d4a8e8);border:none;border-radius:20px;color:#5a2070;font-family:'Quicksand',cursive;font-size:0.85rem;font-weight:700;padding:7px 16px;text-decoration:none;box-shadow:0 3px 10px rgba(155,107,181,0.2);transition:all 0.3s;">🚪 Salir del chat</a>
+    </header>
+
+    <div class="chat-contenedor">
+
+      <!-- Columna izquierda: lista de salas -->
+      <aside class="salas-panel">
+        <h3>Salas</h3>
+        <ul id="lista-salas"></ul>
+      </aside>
+
+      <!-- Columna central: mensajes -->
+      <main class="mensajes-panel">
+
+        <!-- Barra de búsqueda -->
+        <div class="barra-busqueda">
+          <input type="text" id="input-busqueda" placeholder="🔍 Buscar en historial..." />
+        </div>
+
+        <!-- Contenedor de mensajes (scroll infinito aquí) -->
+        <div id="contenedor-mensajes"></div>
+
+        <!-- Zona de escritura -->
+        <div class="zona-escritura">
+          <button id="btn-emoji" title="Emojis">😊</button>
+          <input type="text" id="input-mensaje" placeholder="Escribe un mensaje..." maxlength="500" />
+          <label class="btn-archivo" title="Adjuntar archivo">
+            📎
+            <input type="file" id="input-archivo" accept="image/*,.pdf,.txt" hidden />
+          </label>
+          <button id="btn-enviar">Enviar</button>
+        </div>
+
+        <!-- Panel de emojis (oculto por defecto) -->
+        <div id="panel-emojis" class="oculto"></div>
+
+      </main>
+    </div>
+
+  </div>
+
+  <!-- Notificación visual flotante -->
+  <div id="notificacion-flotante" class="oculto"></div>
+
+  <!-- Audio para notificación (beep generado por código, no necesita archivo) -->
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="chat.js"></script>
+</body>
+</html>
